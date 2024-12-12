@@ -29,9 +29,9 @@ There is a filter which allows the user to select which type of products they wo
 
 The user can add/remove any of these products to their Wishlist.
 
-![image](https://github.com/user-attachments/assets/89f4056c-8d6d-4d4d-8293-1b388043819f)
-
 ![image](https://github.com/user-attachments/assets/47a6ec77-6c34-487f-812a-b42d110b7e99)
+
+![image](https://github.com/user-attachments/assets/89f4056c-8d6d-4d4d-8293-1b388043819f)
 
 The user can also select to edit any of the products, which will redirect them to an edit form.
 
