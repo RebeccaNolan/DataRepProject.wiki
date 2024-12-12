@@ -1,7 +1,7 @@
 # Welcome to Music World
 
 ## Purpose of the App
-This app is a full-stack MERN application designed to manage musical instruments. Features CRUD functions to allow the user to add, edit and delete items, as well as maintain a Wishlist. This app features an intuitive design, and data management using MongoDB.
+This app is a full-stack MERN application designed to manage musical instruments. Features CRUD functions to allow the user to add, edit and delete items, and uses localStorage to as maintain a Wishlist. This app features an intuitive design, and data management using MongoDB.
 
 
 ## Features
