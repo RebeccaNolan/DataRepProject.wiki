@@ -38,3 +38,4 @@ The user can also select to edit any of the products, which will redirect them t
 # Edit form
 
 ![image](https://github.com/user-attachments/assets/ee9fb263-852b-4dbe-8c79-7d7818c26f37)
+User can edit any of the fields 
