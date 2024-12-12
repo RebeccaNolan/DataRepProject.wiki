@@ -1,4 +1,16 @@
 # Welcome to Music World
+
+## Purpose of the App
+brief desc of app
+
+
+## Features
+* View products 
+* Add products
+* Edit product descriptions/image
+* Keep a wishlist
+
+
 ## Home Page
 ![image](https://github.com/user-attachments/assets/c651a2f0-9d44-46b6-b68d-ef7676c2a5ed)
 
