@@ -12,7 +12,7 @@ This app is a full-stack MERN application designed to manage musical instruments
 * **User-friendly navigation:** Users can navigate freely through the navigation bar or buttons.
 
 ## Home Page
-![image](https://github.com/user-attachments/assets/c651a2f0-9d44-46b6-b68d-ef7676c2a5ed)
+![image](https://github.com/user-attachments/assets/a71f0b00-9bad-41e8-87be-750b349863d0)
 
 When the app loads, the products are displayed in a carousel.
 Below it are two buttons, one that redirects to the products page and another for the user to add their own product.
