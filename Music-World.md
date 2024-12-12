@@ -9,7 +9,7 @@ This app is a full-stack MERN application designed to manage musical instruments
 * **Wishlist:** Keeps items in the Wishlist using localStorage
 * **Category Filter:** filter by category to keep things organized.
 * **Carousel:** Visual display of all products on the home page
-* **User-friendly navigation:** Users can navigate freely through the nav bar or buttons.
+* **User-friendly navigation:** Users can navigate freely through the navigation bar or buttons.
 
 ## Home Page
 ![image](https://github.com/user-attachments/assets/c651a2f0-9d44-46b6-b68d-ef7676c2a5ed)
