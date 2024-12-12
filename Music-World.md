@@ -1,14 +1,14 @@
 # Welcome to Music World
-# Home Page
+## Home Page
 ![image](https://github.com/user-attachments/assets/c651a2f0-9d44-46b6-b68d-ef7676c2a5ed)
 When the app loads, the products are displayed in a carousel.
 Below it are two buttons, one that redirects to the products page and another for the user to add their own product.
 
-Add form
+## Add form
 ![image](https://github.com/user-attachments/assets/4476dfbf-1685-4597-af0d-c0661971f5cb)
 All fields must be filled in, or an error message will be displayed, and the form will not be submitted.
 
-# Products
+## Products
 The products page is accessed through the 'View Products' button on the home page, or through the link in the navigation bar.
 ![image](https://github.com/user-attachments/assets/dc3edc36-8e19-43cf-8b1c-aa1c7ddc98c8)
 ![image](https://github.com/user-attachments/assets/9f50d26e-5cc4-47f0-a064-90799d9ea60c)
