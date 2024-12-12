@@ -12,9 +12,9 @@ All fields must be filled in, or an error message will be displayed, and the for
 The products page is accessed through the 'View Products' button on the home page, or through the link in the navigation bar.
 ![image](https://github.com/user-attachments/assets/dc3edc36-8e19-43cf-8b1c-aa1c7ddc98c8)
 ![image](https://github.com/user-attachments/assets/9f50d26e-5cc4-47f0-a064-90799d9ea60c)
-There is a filter which allows the user to select which type of products they would like to see, e.g Piano's.
 
 # Filter
+There is a filter which allows the user to select which type of products they would like to see, e.g Piano's.
 ![image](https://github.com/user-attachments/assets/64f7a856-bd36-44ab-befc-6363131a91db)
 ![image](https://github.com/user-attachments/assets/77cec4fa-22d6-412b-b42f-6bd0a5988020)
 
