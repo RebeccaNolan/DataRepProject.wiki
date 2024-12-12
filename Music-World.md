@@ -1,27 +1,31 @@
-Welcome to Music World
-Home Page
+# Welcome to Music World
+# Home Page
 ![image](https://github.com/user-attachments/assets/c651a2f0-9d44-46b6-b68d-ef7676c2a5ed)
 When the app loads, the products are displayed in a carousel.
 Below it are two buttons, one that redirects to the products page and another for the user to add their own product.
+
 Add form
 ![image](https://github.com/user-attachments/assets/4476dfbf-1685-4597-af0d-c0661971f5cb)
 All fields must be filled in, or an error message will be displayed, and the form will not be submitted.
 
-Products
+# Products
 The products page is accessed through the 'View Products' button on the home page, or through the link in the navigation bar.
 ![image](https://github.com/user-attachments/assets/dc3edc36-8e19-43cf-8b1c-aa1c7ddc98c8)
 ![image](https://github.com/user-attachments/assets/9f50d26e-5cc4-47f0-a064-90799d9ea60c)
 There is a filter which allows the user to select which type of products they would like to see, e.g Piano's.
-filter
+
+# Filter
 ![image](https://github.com/user-attachments/assets/64f7a856-bd36-44ab-befc-6363131a91db)
 ![image](https://github.com/user-attachments/assets/77cec4fa-22d6-412b-b42f-6bd0a5988020)
 
 The user can add/remove any of these products to their Wishlist.
-Wishlist
+
+# Wishlist
 ![image](https://github.com/user-attachments/assets/89f4056c-8d6d-4d4d-8293-1b388043819f)
 ![image](https://github.com/user-attachments/assets/87e1b394-55c4-40b2-9533-327c5e165762)
 ![image](https://github.com/user-attachments/assets/47a6ec77-6c34-487f-812a-b42d110b7e99)
 
 The user can also select to edit any of the products, which will redirect them to an edit form.
-edit form
+
+# Edit form
 ![image](https://github.com/user-attachments/assets/ee9fb263-852b-4dbe-8c79-7d7818c26f37)
