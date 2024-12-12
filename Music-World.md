@@ -18,38 +18,37 @@ When the app loads, the products are displayed in a carousel.
 Below it are two buttons, one that redirects to the products page and another for the user to add their own product.
 
 ## Add form
-![image](https://github.com/user-attachments/assets/4476dfbf-1685-4597-af0d-c0661971f5cb)
+![image](https://github.com/user-attachments/assets/46dabfd7-93c3-4051-aaaf-0218c84876ce)
 
 All fields must be filled in, or an error message will be displayed, and the form will not be submitted.
 
 ## Products
 The products page is accessed through the 'View Products' button on the home page, or through the link in the navigation bar.
 
-![image](https://github.com/user-attachments/assets/dc3edc36-8e19-43cf-8b1c-aa1c7ddc98c8)
-
-![image](https://github.com/user-attachments/assets/9f50d26e-5cc4-47f0-a064-90799d9ea60c)
+![image](https://github.com/user-attachments/assets/b79d4d99-4be8-485c-bc79-99bb88f8ab4d)
 
 ## Filter
 There is a filter which allows the user to select which type of products they would like to see, e.g Piano's.
 
-![image](https://github.com/user-attachments/assets/64f7a856-bd36-44ab-befc-6363131a91db)
+![image](https://github.com/user-attachments/assets/bc78dfaf-dcbf-4195-9438-026a8aac16fa)
 
-![image](https://github.com/user-attachments/assets/77cec4fa-22d6-412b-b42f-6bd0a5988020)
+![image](https://github.com/user-attachments/assets/e9baa327-8037-4f35-990b-80d7afb40268)
 
 
 # Wishlist
 
 The user can add/remove any of these products to their Wishlist.
 
-![image](https://github.com/user-attachments/assets/47a6ec77-6c34-487f-812a-b42d110b7e99)
+![image](https://github.com/user-attachments/assets/13d1f379-80e7-4b5e-a573-ab435d3ac0f4)
 
-![image](https://github.com/user-attachments/assets/89f4056c-8d6d-4d4d-8293-1b388043819f)
+![image](https://github.com/user-attachments/assets/f4ff1187-762f-413f-aca4-d60b77005e60)
 
 The user can also select to edit any of the products, which will redirect them to an edit form.
 
 # Edit form
 
-![image](https://github.com/user-attachments/assets/ee9fb263-852b-4dbe-8c79-7d7818c26f37)
+The user can also select to edit any of the products, which will redirect them to an edit form.
+
 User can edit any of the fields, or cancel if they change their mind. 
 All fields must be filled in before submitting.
 
