@@ -1,15 +1,15 @@
 # Welcome to Music World
 
 ## Purpose of the App
-brief desc of app
+This app is a full-stack MERN application designed to manage musical instruments. Features CRUD functions to allow the user to add, edit and delete items, as well as maintain a Wishlist. This app features an intuitive design, and data management using MongoDB.
 
 
 ## Features
-* View products 
-* Add products
-* Edit product descriptions/image
-* Keep a wishlist
-
+* **Product Management:** Add, delete and update products
+* **Wishlist:** Keeps items in the Wishlist using localStorage
+* **Category Filter:** filter by category to keep things organized.
+* **Carousel:** Visual display of all products on the home page
+* **User-friendly navigation:** Users can navigate freely through the nav bar or buttons.
 
 ## Home Page
 ![image](https://github.com/user-attachments/assets/c651a2f0-9d44-46b6-b68d-ef7676c2a5ed)
