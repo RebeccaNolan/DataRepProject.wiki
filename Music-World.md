@@ -51,3 +51,7 @@ The user can also select to edit any of the products, which will redirect them t
 
 ![image](https://github.com/user-attachments/assets/ee9fb263-852b-4dbe-8c79-7d7818c26f37)
 User can edit any of the fields, or cancel if they change their mind. 
+All fields must be filled in before submitting.
+
+![image](https://github.com/user-attachments/assets/b0467ec2-f6c1-45e4-a767-abcb3a093a10)
+
